@@ -1,39 +1,50 @@
-# DOMS Website
+# doms-website
 
-Premium Next.js storefront concept for DOMS creative stationery.
+`doms` is a web application by Shashank Gupta. This README describes what is actually in the repository — see the file list below.
 
-## Tech Stack
+## What it does
 
-- Next.js App Router
+This repository contains the source code for doms-website. The details below are taken from the files in this repo.
+
+## Features
+
+- App-router routes and layouts live in `app/`
+- Reusable UI components live in `components/`
+- Static assets live in `public/`
+
+## Tech stack
+
+- @studio-freight/lenis
+- Framer Motion
+- gsap
+- lenis
+- lucide-react
+- Next.js
+- React
 - TypeScript
-- React client interactions
-- CSS design system with local font stacks
-- Product-led responsive layouts
 
-## Getting Started
+## How to run
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+## Project structure
 
-## Experience
+- `.gitignore`
+- `.next/`
+- `README.md`
+- `app/`
+- `components/`
+- `next-env.d.ts`
+- `next.config.js`
+- `package-lock.json`
+- `package.json`
+- `public/`
+- `tsconfig.json`
+- `vercel.json`
 
-1. Editorial hero with product composition and fixed navigation
-2. Premium proof marquee
-3. Product catalogue grid
-4. Drag-friendly featured product rail
-5. Interactive drawing studio
-6. Trust and proof section
-7. Editorial testimonials
-8. Filterable product gallery
-9. Studio Collection launch signup
-10. Refined footer and newsletter flow
+## Author
 
-## Design Direction
-
-The interface uses an ivory, ink, terracotta, forest, and brass palette without
-loud glow treatments. The emphasis is on product imagery,
-typographic hierarchy, restrained motion, and polished ecommerce usability.
+Shashank Gupta — GitHub: https://github.com/ApnaShashank · Portfolio: https://shashankqoder.vercel.app
